@@ -21,4 +21,6 @@ scale = Vector2(0.534, 0.534)
 texture = ExtResource("2_o54sr")
 
 [node name="1by1" parent="." unique_id=2026273576 instance=ExtResource("3_a7fjv")]
-position = Vector2(608, 232)
+position = Vector2(576, 236)
+GRID_SIZE = null
+moveAmount = null
